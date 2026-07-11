@@ -69,17 +69,13 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hariomvermagithub&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hariomvermagithub&layout=compact&theme=tokyonight"/>
-</p>
+  
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hariomvermagithub&theme=tokyonight" alt="streak stats"/>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hariomvermagithub&theme=tokyonight&no-frame=true&row=1&column=6" alt="trophies"/>
-</p>
+
 
 ---
 
